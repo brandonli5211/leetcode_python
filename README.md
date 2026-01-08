@@ -17,14 +17,13 @@ leetcode/
 ## Progress Tracking
 
 ### Easy Problems
-- [x] Two Sum (1) - `problems/easy/001_two_sum.py`
-- [x] Contains Duplicate (217) - `problems/easy/217_contains_duplicate.py`
-- [x] Valid Anagram (242) - `problems/easy/242_valid_anagram.py`
-- [x] First Unique Character (387) - `problems/easy/387_first_unique_character.py`
-- [x] Group Anagrams (49) - `problems/easy/049_group_anagrams.py`
+- [ ] Reverse Linked List (206) - `problems/easy/206_reverse_linked_list.py`
+- [ ] Merge Two Sorted Lists (21) - `problems/easy/021_merge_two_sorted_lists.py`
+- [ ] Linked List Cycle (141) - `problems/easy/141_linked_list_cycle.py`
 
 ### Medium Problems
-- [x] Subarray Sum Equals K (560) - `problems/medium/560_subarray_sum_equals_k.py`
+- [ ] Remove Nth Node From End of List (19) - `problems/medium/019_remove_nth_node_from_end.py`
+- [ ] Add Two Numbers (2) - `problems/medium/002_add_two_numbers.py`
 
 ### Hard Problems
 - [ ] (None yet)
