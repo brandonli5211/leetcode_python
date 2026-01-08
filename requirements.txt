@@ -1,0 +1,6 @@
+# LeetCode Practice - Python Requirements
+# Add any dependencies you use for testing or utilities here
+
+# Example (uncomment if needed):
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
